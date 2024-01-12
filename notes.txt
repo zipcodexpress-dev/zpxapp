@@ -1,0 +1,7 @@
+1.
+Change node_modules/react-native-lyhud/index.js with react-native-lyhud.js file
+
+2.
+Update node_modules/react-native-image-resizer/react-native-image-resizer.podspec file 
+replace s.dependency 'React-Core' with s.dependency 'React-RCTImage' in line no 19
+and do pod install

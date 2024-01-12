@@ -1,0 +1,2 @@
+1装完依赖
+2、用react-native-lyhud/index.js替换node_modules/
